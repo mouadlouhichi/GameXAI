@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use GameXAI, please cite the associated research article."
+title: "GameXAI"
+type: software
+authors:
+  - family-names: Louhichi
+    given-names: Mouad
+repository-code: "https://github.com/luigi-saas/GameXAI"
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Game Theory Meets Explainable AI: An Enhanced Approach to Understanding Black Box Models Through Shapley Values"
+  authors:
+    - family-names: Louhichi
+      given-names: Mouad
+    - family-names: Nesmaoui
+      given-names: Redwane
+    - family-names: Lazaar
+      given-names: Mohamed
+  journal: "International Journal of Advanced Computer Science and Applications"
+  year: 2025
+  volume: 16
+  issue: 7
+  start: 716
+  end: 725
+  doi: "10.14569/IJACSA.2025.0160770"
