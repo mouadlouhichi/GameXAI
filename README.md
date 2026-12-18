@@ -9,7 +9,7 @@ A Python implementation of cooperative attribution for large-scale clustering. T
 Python 3.11 or 3.12. On macOS, LightGBM may require `brew install libomp`.
 
 ```bash
-git clone https://github.com/luigi-saas/GameXAI.git
+git clone https://github.com/mouadlouhichi/GameXAI.git
 cd GameXAI
 python3 -m venv .venv
 source .venv/bin/activate
